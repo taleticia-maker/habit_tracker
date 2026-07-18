@@ -1,7 +1,17 @@
 from habit import Habit
-my_habit = Habit('Ler', '10 páginas por dia')
-print(my_habit.name)
-print(my_habit.description)
-print(my_habit.creation_date)
-print(my_habit.active)
-print(my_habit.history)
+from habit_manager import HabitManager
+from storage import Storage
+
+manager = HabitManager()
+
+manager.add_habit(Habit("Ler", "30 min"))
+manager.add_habit(Habit("Academia", "Treino"))
+
+storage = Storage()
+
+storage.save(manager.habits)
+
+loaded = storage.load()
+
+for habit in loaded:
+    print(habit)

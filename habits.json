@@ -1,0 +1,16 @@
+[
+    {
+        "name": "Ler",
+        "description": "30 min",
+        "creation_date": "2026-07-18",
+        "active": true,
+        "history": []
+    },
+    {
+        "name": "Academia",
+        "description": "Treino",
+        "creation_date": "2026-07-18",
+        "active": true,
+        "history": []
+    }
+]
